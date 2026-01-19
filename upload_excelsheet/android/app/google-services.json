@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "801651610386",
+    "project_id": "assignment-read-write",
+    "storage_bucket": "assignment-read-write.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:801651610386:android:761f0474f76c71191a59cb",
+        "android_client_info": {
+          "package_name": "com.example.stud_pdf_view"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMqdThuVsL0sZ_FUzr7j-6DTFBUjOvWXo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:801651610386:android:5b62a51ba0e40a3d1a59cb",
+        "android_client_info": {
+          "package_name": "com.example.upload_excelsheet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMqdThuVsL0sZ_FUzr7j-6DTFBUjOvWXo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:801651610386:android:0bdf3001c3159fba1a59cb",
+        "android_client_info": {
+          "package_name": "com.example.upload_pdf"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMqdThuVsL0sZ_FUzr7j-6DTFBUjOvWXo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
